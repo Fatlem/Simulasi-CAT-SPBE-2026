@@ -4,8 +4,25 @@
     <meta charset="utf-8" />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, minimum-scale=1"
+      content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no"
     />
+    <script>
+      // WebKit can allow pinch gestures even when the viewport has scale limits.
+      (() => {
+        const preventZoom = (event) => {
+          if (event.cancelable) event.preventDefault();
+        };
+        const blockPinch = (event) => {
+          if (event.touches.length > 1) preventZoom(event);
+        };
+        const options = { capture: true, passive: false };
+        for (const type of ["gesturestart", "gesturechange", "gestureend"]) {
+          document.addEventListener(type, preventZoom, options);
+        }
+        document.addEventListener("touchstart", blockPinch, options);
+        document.addEventListener("touchmove", blockPinch, options);
+      })();
+    </script>
     <title>Latihan CAT 2026 · Kemenkum dan Kemenimipas</title>
     <meta name="theme-color" content="#102651" />
     <meta name="apple-mobile-web-app-title" content="CAT 2026" />

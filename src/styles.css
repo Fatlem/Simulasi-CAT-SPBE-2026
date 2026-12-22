@@ -2,6 +2,20 @@
 @import "tailwindcss/utilities.css" layer(utilities) source(none);
 @source "./";
 
+/* Permit scrolling but not pinch or double-tap zoom, including nested panels. */
+html,
+body,
+#root,
+dialog,
+#numbers {
+  touch-action: pan-x pan-y;
+}
+@media (any-pointer: coarse) {
+  body select {
+    font-size: 16px;
+  }
+}
+
 * {
   box-sizing: border-box;
 }
