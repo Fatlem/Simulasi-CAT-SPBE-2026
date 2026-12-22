@@ -1,0 +1,602 @@
+[
+  {
+    "id": "pemasyarakatan-001",
+    "topik": "Pemasyarakatan",
+    "soal": "Undang-undang yang secara khusus mengatur Pemasyarakatan dan menggantikan UU Nomor 12 Tahun 1995 adalah…",
+    "pilihan": [
+      "UU Nomor 6 Tahun 2011",
+      "UU Nomor 11 Tahun 2012",
+      "UU Nomor 25 Tahun 2009",
+      "UU Nomor 20 Tahun 2023",
+      "UU Nomor 22 Tahun 2022"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-002",
+    "topik": "Pemasyarakatan",
+    "soal": "Di mana kedudukan pemasyarakatan dalam sistem penegakan hukum?",
+    "pilihan": [
+      "Bagian dari administrasi kepabeanan",
+      "Subsistem peradilan pidana",
+      "Lembaga pembentuk undang-undang",
+      "Pengadilan tingkat banding",
+      "Lembaga penentu vonis"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-003",
+    "topik": "Pemasyarakatan",
+    "soal": "Kombinasi mana yang merupakan kelompok Warga Binaan menurut UU Pemasyarakatan?",
+    "pilihan": [
+      "Narapidana, saksi dan korban",
+      "Tahanan, hakim dan Klien",
+      "Semua pengunjung serta petugas",
+      "Narapidana, Anak Binaan dan Klien",
+      "Tahanan, penyidik dan jaksa"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-004",
+    "topik": "Pemasyarakatan",
+    "soal": "Lembaga yang fungsi utamanya memberi pelayanan kepada Tahanan adalah…",
+    "pilihan": [
+      "Rutan",
+      "Bapas",
+      "LPKA",
+      "Lapas",
+      "Rudenim"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-005",
+    "topik": "Pemasyarakatan",
+    "soal": "Tempat utama pelaksanaan pembinaan bagi Narapidana dewasa adalah…",
+    "pilihan": [
+      "LPAS",
+      "TPI",
+      "Lapas",
+      "Bapas",
+      "Rudenim"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-006",
+    "topik": "Pemasyarakatan",
+    "soal": "Lembaga yang menjalankan pembimbingan kemasyarakatan terhadap Klien adalah…",
+    "pilihan": [
+      "Rutan",
+      "Polsek",
+      "Rudenim",
+      "Kantor Imigrasi",
+      "Bapas"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-007",
+    "topik": "Pemasyarakatan",
+    "soal": "Anak Binaan menjalani masa pidana di lembaga khusus yang disebut…",
+    "pilihan": [
+      "Kantor wilayah",
+      "LPKA",
+      "Bapas",
+      "Lapas dewasa",
+      "Rudenim"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-008",
+    "topik": "Pemasyarakatan",
+    "soal": "Lembaga yang berfungsi menempatkan Anak sementara selama proses peradilan adalah…",
+    "pilihan": [
+      "Bapas",
+      "Lapas dewasa",
+      "Rumah Detensi Imigrasi",
+      "LPAS",
+      "LPKA"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-009",
+    "topik": "Pemasyarakatan",
+    "soal": "Menurut UU 22/2022, rentang usia dalam definisi Anak Binaan yang menjalani pembinaan di LPKA ialah…",
+    "pilihan": [
+      "Sudah 14 tahun tetapi belum 18 tahun",
+      "Sudah 10 tahun tetapi belum 14 tahun",
+      "Sudah 18 tahun sampai 21 tahun",
+      "Semua yang belum 21 tahun",
+      "Sudah 8 tahun tetapi belum 12 tahun"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-010",
+    "topik": "Pemasyarakatan",
+    "soal": "Seseorang yang berada dalam pembimbingan kemasyarakatan, baik dewasa maupun anak, disebut…",
+    "pilihan": [
+      "Wali Pemasyarakatan",
+      "Saksi pelapor",
+      "Klien Pemasyarakatan",
+      "Penasihat hukum",
+      "Deteni"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-011",
+    "topik": "Pemasyarakatan",
+    "soal": "Tujuan pembinaan menurut UU Pemasyarakatan terutama meningkatkan…",
+    "pilihan": [
+      "Jumlah hari penahanan",
+      "Besaran pidana denda",
+      "Kapasitas bangunan semata",
+      "Jumlah perkara di pengadilan",
+      "Kualitas kepribadian dan kemandirian"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-012",
+    "topik": "Pemasyarakatan",
+    "soal": "Kegiatan yang mendukung kondisi fisik dan psikologis penghuni termasuk fungsi…",
+    "pilihan": [
+      "Pemeriksaan kasasi",
+      "Perawatan",
+      "Penyidikan",
+      "Penuntutan",
+      "Pencegahan keimigrasian"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-013",
+    "topik": "Pemasyarakatan",
+    "soal": "Kegiatan pencegahan, penindakan dan pemulihan gangguan ketertiban di Rutan dan Lapas disebut…",
+    "pilihan": [
+      "Penyidikan",
+      "Penuntutan",
+      "Pembebasan",
+      "Pengamanan",
+      "Pengamatan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-014",
+    "topik": "Pemasyarakatan",
+    "soal": "Istilah khusus untuk fungsi pencegahan, penegakan disiplin dan pemulihan ketertiban di LPAS dan LPKA adalah…",
+    "pilihan": [
+      "Pengamatan",
+      "Pengamanan",
+      "Penuntutan",
+      "Penyitaan",
+      "Asimilasi"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-015",
+    "topik": "Pemasyarakatan",
+    "soal": "Manakah yang berada di luar enam fungsi Pemasyarakatan menurut UU 22/2022?",
+    "pilihan": [
+      "Perawatan",
+      "Pengamanan",
+      "Penuntutan",
+      "Pelayanan",
+      "Pembinaan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-016",
+    "topik": "Pemasyarakatan",
+    "soal": "Kegiatan sistematis mengumpulkan, mengolah, menganalisis dan menyajikan data sosial untuk kebutuhan proses peradilan serta pembinaan disebut…",
+    "pilihan": [
+      "Pemeriksaan paspor",
+      "Penilaian kinerja pegawai",
+      "Audit gedung",
+      "Pemeriksaan kas",
+      "Penelitian Kemasyarakatan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-017",
+    "topik": "Pemasyarakatan",
+    "soal": "Siapa yang menjalankan fungsi penelitian kemasyarakatan dan pembimbingan Klien sesuai tugas profesinya?",
+    "pilihan": [
+      "Juru sita",
+      "Pembimbing Kemasyarakatan",
+      "Petugas loket paspor",
+      "Hakim konstitusi",
+      "Penasihat hukum keluarga"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-018",
+    "topik": "Pemasyarakatan",
+    "soal": "Siapa yang membantu kepala Lapas atau kepala LPKA menjalankan pembinaan bagi Narapidana atau Anak Binaan yang menjadi tanggungannya?",
+    "pilihan": [
+      "Penjamin keimigrasian",
+      "Kepala desa",
+      "Saksi ahli",
+      "Wali Pemasyarakatan",
+      "Jaksa penuntut umum"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-019",
+    "topik": "Pemasyarakatan",
+    "soal": "Apa makna reintegrasi sosial dalam konteks pemasyarakatan?",
+    "pilihan": [
+      "Mempersiapkan seseorang kembali berperan secara bertanggung jawab di masyarakat",
+      "Mengisolasi seseorang secara permanen",
+      "Mengganti putusan pengadilan",
+      "Menyeragamkan seluruh program tanpa asesmen",
+      "Menghapus seluruh kewajiban hukum"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-020",
+    "topik": "Pemasyarakatan",
+    "soal": "Pelatihan menjahit disertai latihan membuat rencana usaha terutama merupakan pembinaan…",
+    "pilihan": [
+      "Penuntutan",
+      "Administrasi pidana",
+      "Kemandirian",
+      "Penyidikan",
+      "Pengamanan fisik"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-021",
+    "topik": "Pemasyarakatan",
+    "soal": "Program pengendalian emosi dan pembentukan tanggung jawab terutama mengembangkan…",
+    "pilihan": [
+      "Keterampilan mekanik",
+      "Administrasi kunjungan",
+      "Kapasitas hunian",
+      "Penetapan putusan",
+      "Kepribadian"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-022",
+    "topik": "Pemasyarakatan",
+    "soal": "Asas kehilangan kemerdekaan sebagai satu-satunya penderitaan paling tepat diwujudkan dengan…",
+    "pilihan": [
+      "Menjadikan makanan sebagai alat tekanan",
+      "Menjalankan pembatasan sesuai putusan sambil tetap menghormati hak dasar",
+      "Menambahkan penghinaan sebagai hukuman",
+      "Menghentikan seluruh perawatan",
+      "Menghapus semua akses pengaduan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-023",
+    "topik": "Pemasyarakatan",
+    "soal": "Petugas menetapkan kegiatan sesuai hasil asesmen kebutuhan dan risiko masing-masing peserta. Asas yang paling langsung tampak ialah…",
+    "pilihan": [
+      "Penyeragaman",
+      "Kerahasiaan mutlak",
+      "Kekebalan hukum",
+      "Proporsionalitas",
+      "Pembalasan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-024",
+    "topik": "Pemasyarakatan",
+    "soal": "Pengurangan masa menjalani pidana bagi Narapidana yang memenuhi ketentuan disebut…",
+    "pilihan": [
+      "Remisi",
+      "Deportasi",
+      "Pencegahan",
+      "Ekstradisi",
+      "Praperadilan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-025",
+    "topik": "Pemasyarakatan",
+    "soal": "Apa ciri utama pembebasan bersyarat dibanding bebas karena masa pidana selesai sepenuhnya?",
+    "pilihan": [
+      "Seluruh riwayat perkara dihapus",
+      "Diberikan pengunjung saat kunjungan",
+      "Masih ada syarat serta pembimbingan dan pengawasan yang harus dijalani",
+      "Putusan otomatis batal",
+      "Tidak ada kewajiban apa pun sejak keluar"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-026",
+    "topik": "Pemasyarakatan",
+    "soal": "Dalam konteks pembinaan, asimilasi terutama berarti…",
+    "pilihan": [
+      "Pembatalan seluruh sisa pidana",
+      "Pemindahan kewarganegaraan",
+      "Pemeriksaan barang impor",
+      "Penghapusan identitas",
+      "Proses membaurkan peserta pembinaan dalam kehidupan masyarakat sesuai ketentuan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-027",
+    "topik": "Pemasyarakatan",
+    "soal": "Mengapa data keluarga dan dukungan lingkungan penting dalam rencana reintegrasi?",
+    "pilihan": [
+      "Menghapus tanggung jawab lembaga",
+      "Menilai kesiapan dukungan dan kebutuhan pendampingan setelah kembali",
+      "Menentukan vonis baru secara otomatis",
+      "Menentukan hak dasar berdasarkan kekayaan",
+      "Menyebarkan alamat ke publik"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-028",
+    "topik": "Pemasyarakatan",
+    "soal": "Seorang Tahanan masih menjalani proses peradilan. Apa prinsip penting dalam komunikasi petugas?",
+    "pilihan": [
+      "Mendesak pengakuan sebagai syarat layanan",
+      "Mengumumkan dugaan sebagai fakta",
+      "Menyamakan statusnya dengan Klien Bapas",
+      "Menggunakan istilah sesuai status dan menghormati praduga tak bersalah",
+      "Menyebutnya terpidana sebelum putusan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-029",
+    "topik": "Pemasyarakatan",
+    "soal": "Hak menyampaikan pengaduan paling nyata diwujudkan dengan…",
+    "pilihan": [
+      "Kanal yang dapat diakses, pencatatan dan tindak lanjut tanpa intimidasi",
+      "Mewajibkan pengadu mengumumkan keluhan di depan semua penghuni",
+      "Membatasi pengaduan pada hal yang menguntungkan petugas",
+      "Menghapus laporan yang belum diperiksa",
+      "Menolak seluruh laporan lisan tanpa memberi bantuan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-030",
+    "topik": "Pemasyarakatan",
+    "soal": "Apa contoh pelibatan masyarakat dalam pembinaan yang terarah?",
+    "pilihan": [
+      "Menjadikan publik penentu masa pidana",
+      "Menyerahkan dokumen perkara kepada relawan tanpa izin",
+      "Kerja sama lembaga pelatihan dengan pengawasan dan sasaran kompetensi terukur",
+      "Membuka data pribadi seluruh peserta",
+      "Menyerahkan penetapan sanksi kepada sponsor"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-031",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Jumlah aktual penghuni berbeda dengan rekap saat pergantian regu. Tindakan awal paling tepat?",
+    "pilihan": [
+      "Ubah angka agar cocok",
+      "Tunggu laporan akhir bulan",
+      "Abaikan jika selisih hanya satu",
+      "Salin jumlah regu sebelumnya",
+      "Verifikasi ulang sesuai prosedur, cocokkan catatan pergerakan dan laporkan selisih segera"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-032",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Petugas mendengar dua penghuni berselisih dan situasi memanas. Respons awal yang sesuai ialah…",
+    "pilihan": [
+      "Rekam untuk media sosial",
+      "Utamakan keselamatan, minta dukungan sesuai prosedur dan upayakan peredaan secara tenang",
+      "Ikut berteriak",
+      "Biarkan sampai ada korban",
+      "Tetapkan hukuman kelompok"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-033",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Penghuni mengeluh sakit dan meminta pertolongan. Apa peran awal petugas pengamanan?",
+    "pilihan": [
+      "Tunda sampai keluarga datang",
+      "Berikan obat milik penghuni lain",
+      "Jadikan bantuan sebagai hadiah kedisiplinan",
+      "Hubungkan dengan tenaga kesehatan sesuai urgensi dan catat tindak lanjut",
+      "Tentukan sendiri diagnosis"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-034",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Seorang penghuni mengungkapkan keinginan menyakiti diri. Apa prioritas petugas?",
+    "pilihan": [
+      "Jaga keselamatannya, pastikan pendampingan dan segera aktifkan bantuan profesional sesuai prosedur",
+      "Biarkan sendirian sampai tenang",
+      "Umumkan kepada penghuni lain",
+      "Tunggu laporan tertulis dahulu",
+      "Anggap sebagai pelanggaran disiplin saja"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-035",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Keluarga menawarkan hadiah agar barang bawaan tidak diperiksa. Apa langkah tepat?",
+    "pilihan": [
+      "Alihkan imbalan kepada rekan",
+      "Buat pengecualian tanpa catatan",
+      "Tolak, tetap jalankan ketentuan pemeriksaan dan laporkan upaya tersebut",
+      "Terima jika barang kecil",
+      "Izinkan karena pengunjung rutin"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-036",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Pengunjung membawa barang yang status izinnya belum jelas. Bagaimana menanganinya?",
+    "pilihan": [
+      "Masukkan dulu lalu periksa belakangan",
+      "Simpan sebagai milik pribadi",
+      "Langsung musnahkan tanpa dasar",
+      "Serahkan keputusan kepada pengunjung",
+      "Tunda penyerahan dan verifikasi ketentuan kepada pihak berwenang"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-037",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Bagian mana yang paling penting dalam laporan insiden?",
+    "pilihan": [
+      "Komentar umum tanpa waktu",
+      "Kronologi terverifikasi, waktu, lokasi, tindakan dan sumber keterangan",
+      "Dugaan motif sebagai fakta",
+      "Gelar semua peserta rapat",
+      "Jumlah pengikut media sosial saksi"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-038",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Aduan menuduh rekan satu regu melakukan kekerasan. Apa tindakan profesional?",
+    "pilihan": [
+      "Sebarkan nama pelapor",
+      "Minta pelapor menarik aduan",
+      "Putuskan sendiri bersalah tanpa pemeriksaan",
+      "Jaga keselamatan pelapor, dokumentasikan dan teruskan melalui jalur berwenang yang bebas konflik",
+      "Batalkan laporan demi solidaritas"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-039",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Catatan kunjungan memuat identitas keluarga. Siapa yang boleh mengaksesnya?",
+    "pilihan": [
+      "Petugas berwenang sebatas kebutuhan tugas",
+      "Seluruh pengunjung pada hari itu",
+      "Semua grup percakapan pegawai",
+      "Pihak yang sekadar mengenal keluarga",
+      "Siapa pun yang meminta salinan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-040",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Ada pemberitahuan perubahan jadwal kunjungan yang sah. Bagaimana mengurangi perjalanan sia-sia keluarga?",
+    "pilihan": [
+      "Ganti papan informasi di ruang pegawai saja",
+      "Batalkan seluruh reservasi tanpa pemberitahuan",
+      "Perbarui kanal resmi dan beri tahu pengunjung terjadwal beserta opsi penjadwalan ulang",
+      "Umumkan setelah kunjungan selesai",
+      "Beri tahu satu keluarga untuk meneruskan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-041",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Seorang penghuni tidak dapat membaca formulir pengaduan. Petugas sebaiknya…",
+    "pilihan": [
+      "Minta sesama penghuni menyebarkan isi aduan",
+      "Tolak karena formulir harus diisi",
+      "Isi dengan perkiraan petugas",
+      "Hilangkan bagian yang mengkritik petugas",
+      "Fasilitasi bantuan yang menjaga privasi, bacakan kembali isi dan minta konfirmasi"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-042",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Dalam apel serah terima, tugas tindak lanjut belum memiliki penanggung jawab. Perbaikan paling tepat ialah…",
+    "pilihan": [
+      "Kirim pesan tanpa penerima tertentu",
+      "Tetapkan petugas, batas waktu dan cara mengonfirmasi penyelesaian",
+      "Anggap semua orang otomatis bertanggung jawab",
+      "Hapus tugas yang belum selesai",
+      "Tunda pencatatan sampai hari berikutnya"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-043",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Bagaimana membuktikan pelatihan keterampilan menghasilkan peningkatan kemampuan?",
+    "pilihan": [
+      "Gunakan jumlah kursi tersedia",
+      "Hitung biaya konsumsi",
+      "Periksa lama pidato pembukaan",
+      "Bandingkan unjuk kerja sebelum dan sesudah menggunakan rubrik setara",
+      "Hitung spanduk kegiatan"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-044",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Satu peserta berhenti mengikuti kegiatan setelah mengalami kesulitan belajar. Tindakan pembinaan yang sesuai?",
+    "pilihan": [
+      "Cari penyebab, koordinasikan penyesuaian dengan pembina dan tinjau kembali kemajuan",
+      "Langsung simpulkan malas",
+      "Hapus dari seluruh program selamanya",
+      "Umumkan kekurangannya",
+      "Gunakan hasil peserta lain sebagai nilainya"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-045",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Rekap awal 425 penghuni. Hari itu 12 masuk, 7 bebas dan 3 pindah keluar. Jumlah akhir?",
+    "pilihan": [
+      "421",
+      "423",
+      "427",
+      "430",
+      "437"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-046",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Kapasitas 300 orang dan jumlah penghuni 390 orang. Berapa persentase kelebihan terhadap kapasitas?",
+    "pilihan": [
+      "130%",
+      "90%",
+      "23,1%",
+      "70%",
+      "30%"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-047",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Dari 80 peserta pembinaan, 68 menyelesaikan program. Berapa tingkat penyelesaian?",
+    "pilihan": [
+      "92%",
+      "85%",
+      "80%",
+      "82%",
+      "88%"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-048",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Tiga regu menyerahkan 18, 21 dan 24 catatan. Enam catatan masing-masing tercatat tepat dua kali. Berapa catatan unik jika sisanya tunggal?",
+    "pilihan": [
+      "60",
+      "63",
+      "69",
+      "57",
+      "51"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-049",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Kegiatan dimulai pukul 08.35 dan berakhir pukul 11.20 dengan jeda 15 menit. Berapa waktu efektif?",
+    "pilihan": [
+      "150 menit",
+      "145 menit",
+      "155 menit",
+      "165 menit",
+      "180 menit"
+    ]
+  },
+  {
+    "id": "pemasyarakatan-050",
+    "topik": "Dinas pemasyarakatan",
+    "soal": "Sebanyak 75 paket dibagikan rata ke lima kelompok. Dua kelompok mengembalikan masing-masing tiga paket. Berapa paket yang tetap diterima seluruh kelompok?",
+    "pilihan": [
+      "70",
+      "72",
+      "69",
+      "60",
+      "65"
+    ]
+  }
+]

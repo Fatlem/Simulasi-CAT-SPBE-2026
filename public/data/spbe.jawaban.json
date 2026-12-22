@@ -1,0 +1,402 @@
+{
+  "spbe-001": {
+    "kunci": "E",
+    "pembahasan": "Pemetaan menunjukkan tumpang tindih dan kebutuhan unik sebelum keputusan investasi."
+  },
+  "spbe-002": {
+    "kunci": "B",
+    "pembahasan": "Interoperabilitas membutuhkan kesamaan makna data dan mekanisme akses yang sah."
+  },
+  "spbe-003": {
+    "kunci": "D",
+    "pembahasan": "Pengiriman berhasil tetapi arti data berbeda. Ini masalah semantik."
+  },
+  "spbe-004": {
+    "kunci": "A",
+    "pembahasan": "Tingkat penyelesaian mandiri mengukur hasil yang dialami pengguna."
+  },
+  "spbe-005": {
+    "kunci": "C",
+    "pembahasan": "Arsitektur memperlihatkan keterkaitan antardomain."
+  },
+  "spbe-006": {
+    "kunci": "E",
+    "pembahasan": "Pembeda utamanya ialah standardisasi dan pemakaian bersama. Lisensi perangkat lunak merupakan dimensi berbeda."
+  },
+  "spbe-007": {
+    "kunci": "B",
+    "pembahasan": "Kebutuhan khas instansi menjadi dasar pembedaan. Jaringan dan pusat data adalah infrastruktur."
+  },
+  "spbe-008": {
+    "kunci": "D",
+    "pembahasan": "Peta rencana menerjemahkan arah pengembangan menjadi langkah pelaksanaan yang terkoordinasi."
+  },
+  "spbe-009": {
+    "kunci": "A",
+    "pembahasan": "Urutan aktivitas dan pelaku menjelaskan cara kerja organisasi. Aplikasi merupakan sarana pendukung."
+  },
+  "spbe-010": {
+    "kunci": "C",
+    "pembahasan": "Pengajuan cuti mendukung tata kelola internal. Pilihan lainnya melayani pihak luar."
+  },
+  "spbe-011": {
+    "kunci": "E",
+    "pembahasan": "Kemungkinan dan dampak membantu memprioritaskan risiko serta menetapkan pemilik dan responsnya."
+  },
+  "spbe-012": {
+    "kunci": "B",
+    "pembahasan": "Digitalisasi alur yang berlebihan mempertahankan pemborosan. Kontrol wajib tetap perlu dipertahankan."
+  },
+  "spbe-013": {
+    "kunci": "D",
+    "pembahasan": "Periode dan komposisi kasus sebanding mengurangi bias. Median dan ekor distribusi menangkap pengalaman tipikal dan lambat."
+  },
+  "spbe-014": {
+    "kunci": "A",
+    "pembahasan": "Sebanyak 300 dari 1.200 sesi tidak selesai. Penyebutnya seluruh sesi yang mulai."
+  },
+  "spbe-015": {
+    "kunci": "C",
+    "pembahasan": "Pemetaan mencegah putusnya proses hilir dan hilangnya arsip yang masih diperlukan."
+  },
+  "spbe-016": {
+    "kunci": "E",
+    "pembahasan": "Penanggung jawab dan siklus tinjau menjaga pengetahuan dapat digunakan dan dipercaya."
+  },
+  "spbe-017": {
+    "kunci": "B",
+    "pembahasan": "Total A = 120 + 3 × 40 = 240 juta. B = 180 + 3 × 15 = 225 juta."
+  },
+  "spbe-018": {
+    "kunci": "D",
+    "pembahasan": "Kemampuan berpindah harus dapat dibuktikan melalui serah terima data, pengetahuan dan hak yang diperlukan."
+  },
+  "spbe-019": {
+    "kunci": "A",
+    "pembahasan": "Responsible melaksanakan pekerjaan. Accountable memegang akuntabilitas akhir atas hasilnya."
+  },
+  "spbe-020": {
+    "kunci": "C",
+    "pembahasan": "Target performa menyebut batas waktu, persentase dan kondisi beban."
+  },
+  "spbe-021": {
+    "kunci": "E",
+    "pembahasan": "User acceptance testing menilai apakah sistem memenuhi kebutuhan pengguna sebenarnya."
+  },
+  "spbe-022": {
+    "kunci": "B",
+    "pembahasan": "Uji regresi memeriksa apakah perubahan merusak fungsi yang sebelumnya berjalan."
+  },
+  "spbe-023": {
+    "kunci": "D",
+    "pembahasan": "Uji nilai batas memeriksa tepat di batas serta satu nilai di kedua sisinya."
+  },
+  "spbe-024": {
+    "kunci": "A",
+    "pembahasan": "Kunci unik mencegah duplikasi secara atomik. Pengulangan harus mengembalikan hasil yang konsisten."
+  },
+  "spbe-025": {
+    "kunci": "C",
+    "pembahasan": "Use case menjelaskan fungsi yang dibutuhkan aktor. Sequence merinci urutan pesan."
+  },
+  "spbe-026": {
+    "kunci": "E",
+    "pembahasan": "Lifeline dan pesan pada diagram sekuens memperlihatkan urutan interaksi."
+  },
+  "spbe-027": {
+    "kunci": "B",
+    "pembahasan": "Prasyarat, aksi dan hasil teramati memungkinkan pengujian berulang."
+  },
+  "spbe-028": {
+    "kunci": "D",
+    "pembahasan": "Pull request menampilkan perubahan dan hasil uji sebelum keputusan penggabungan."
+  },
+  "spbe-029": {
+    "kunci": "A",
+    "pembahasan": "Uji unit menargetkan fungsi kecil dan mengisolasi dependensi sehingga cepat dan terulang."
+  },
+  "spbe-030": {
+    "kunci": "C",
+    "pembahasan": "Canary membatasi dampak awal melalui sebagian kecil trafik yang dipantau."
+  },
+  "spbe-031": {
+    "kunci": "E",
+    "pembahasan": "Pola expand-contract menjaga kompatibilitas dua versi selama transisi."
+  },
+  "spbe-032": {
+    "kunci": "B",
+    "pembahasan": "First in, first out memproses tugas yang datang paling awal terlebih dahulu."
+  },
+  "spbe-033": {
+    "kunci": "D",
+    "pembahasan": "Bilangan genap ialah 2, 4, 6. Jumlah kuadratnya 4 + 16 + 36 = 56."
+  },
+  "spbe-034": {
+    "kunci": "A",
+    "pembahasan": "Pohon pencarian seimbang 10 tingkat menampung 2 pangkat 10 dikurangi 1 atau 1.023 elemen."
+  },
+  "spbe-035": {
+    "kunci": "C",
+    "pembahasan": "Jumlah operasi adalah n × n. Konstanta tidak mengubah orde kuadratik."
+  },
+  "spbe-036": {
+    "kunci": "E",
+    "pembahasan": "Pengguna yang tidak membedakan warna tetap memerlukan identifikasi kolom dan cara memperbaikinya."
+  },
+  "spbe-037": {
+    "kunci": "B",
+    "pembahasan": "D mulai setelah hari ke-5 dan selesai hari ke-9. E selesai hari ke-11. Jalur kritis B-D-E."
+  },
+  "spbe-038": {
+    "kunci": "D",
+    "pembahasan": "Retrospective meninjau cara kerja dan perbaikan. Review berfokus pada hasil produk dan langkah selanjutnya."
+  },
+  "spbe-039": {
+    "kunci": "A",
+    "pembahasan": "HAVING menyaring hasil agregasi. WHERE menyaring baris sebelum pengelompokan."
+  },
+  "spbe-040": {
+    "kunci": "C",
+    "pembahasan": "LEFT JOIN mempertahankan baris kiri. Hitung kolom ID permohonan non-null untuk memperoleh nol."
+  },
+  "spbe-041": {
+    "kunci": "E",
+    "pembahasan": "Foreign key menjaga integritas referensial. UNIQUE justru dapat membatasi pemohon hanya satu kali."
+  },
+  "spbe-042": {
+    "kunci": "B",
+    "pembahasan": "Atomicity memperlakukan operasi dalam satu transaksi sebagai satu kesatuan."
+  },
+  "spbe-043": {
+    "kunci": "D",
+    "pembahasan": "Rencana eksekusi menunjukkan apakah mesin memindai seluruh tabel dan apakah indeks sesuai."
+  },
+  "spbe-044": {
+    "kunci": "A",
+    "pembahasan": "COUNT(kolom) mengabaikan NULL. DISTINCT menyisakan dua nilai berbeda A dan B."
+  },
+  "spbe-045": {
+    "kunci": "C",
+    "pembahasan": "Setiap dokumen berpasangan dengan dua pembayaran. Agregasikan dahulu sebelum menjumlahkan nilai agar tidak terhitung berulang."
+  },
+  "spbe-046": {
+    "kunci": "E",
+    "pembahasan": "Pada relasi satu ke banyak, sisi banyak menyimpan rujukan ke sisi satu."
+  },
+  "spbe-047": {
+    "kunci": "B",
+    "pembahasan": "Pemisahan menghilangkan ketergantungan id_berkas ke nama_unit melalui id_unit dan mengurangi anomali pembaruan."
+  },
+  "spbe-048": {
+    "kunci": "D",
+    "pembahasan": "Dirty read mengacu pada pembacaan data yang belum disahkan sehingga bisa hilang saat rollback."
+  },
+  "spbe-049": {
+    "kunci": "A",
+    "pembahasan": "Siklus saling menunggu menghalangi kemajuan. Urutan pengambilan kunci yang konsisten membantu mencegahnya."
+  },
+  "spbe-050": {
+    "kunci": "C",
+    "pembahasan": "Syarat versi pada operasi tulis memastikan konflik terdeteksi secara atomik bila data telah berubah."
+  },
+  "spbe-051": {
+    "kunci": "E",
+    "pembahasan": "Jumlah baris yang sama tidak membuktikan kesamaan isi. Rekonsiliasi perlu memperhitungkan aturan transformasi."
+  },
+  "spbe-052": {
+    "kunci": "B",
+    "pembahasan": "NULL menyatakan nilai tak diketahui. Perbandingan biasa dengan NULL tidak bernilai benar."
+  },
+  "spbe-053": {
+    "kunci": "D",
+    "pembahasan": "Interval setengah terbuka mencakup pecahan detik di akhir Januari dan tidak memasukkan awal Februari."
+  },
+  "spbe-054": {
+    "kunci": "A",
+    "pembahasan": "GET memiliki semantik baca. Metode lain biasanya membuat, mengganti, mengubah atau menghapus."
+  },
+  "spbe-055": {
+    "kunci": "C",
+    "pembahasan": "201 Created menandai sumber daya telah dibuat. 202 hanya menyatakan permintaan diterima untuk diproses."
+  },
+  "spbe-056": {
+    "kunci": "E",
+    "pembahasan": "202 Accepted menunjukkan penerimaan tanpa menjamin pemrosesan telah selesai."
+  },
+  "spbe-057": {
+    "kunci": "B",
+    "pembahasan": "429 menandakan laju berlebih. Menunggu mengurangi tekanan dan mencegah lonjakan permintaan ulang."
+  },
+  "spbe-058": {
+    "kunci": "D",
+    "pembahasan": "Perubahan tipe melanggar kontrak yang diandalkan klien. Sediakan migrasi atau versi baru."
+  },
+  "spbe-059": {
+    "kunci": "A",
+    "pembahasan": "Pencatatan tugas bersama transaksi dan pemrosesan asinkron memisahkan ketersediaan portal dari email."
+  },
+  "spbe-060": {
+    "kunci": "C",
+    "pembahasan": "Antrean khusus mengisolasi pesan bermasalah untuk ditelaah tanpa menghalangi pesan valid."
+  },
+  "spbe-061": {
+    "kunci": "E",
+    "pembahasan": "ID korelasi mengikat catatan dari satu alur meski banyak permintaan berjalan bersamaan."
+  },
+  "spbe-062": {
+    "kunci": "B",
+    "pembahasan": "Circuit breaker membuka rangkaian saat ambang gagal tercapai lalu menguji pemulihan secara terbatas."
+  },
+  "spbe-063": {
+    "kunci": "D",
+    "pembahasan": "Deskripsi kontrak dapat digunakan untuk dokumentasi, pembuatan klien dan pengujian kesesuaian."
+  },
+  "spbe-064": {
+    "kunci": "A",
+    "pembahasan": "DNS memetakan nama ke alamat IP."
+  },
+  "spbe-065": {
+    "kunci": "C",
+    "pembahasan": "Tersisa 5 bit host. Dari 32 alamat, kurangi alamat jaringan dan broadcast."
+  },
+  "spbe-066": {
+    "kunci": "E",
+    "pembahasan": "Penyeimbang beban dapat mengeluarkan server yang gagal pemeriksaan dari rotasi."
+  },
+  "spbe-067": {
+    "kunci": "B",
+    "pembahasan": "Metrik ini membedakan pool yang penuh dari kueri lama yang menahan koneksi."
+  },
+  "spbe-068": {
+    "kunci": "D",
+    "pembahasan": "30 × 24 × 60 × 0,001 = 43,2 menit. Pecahan 0,2 menit sama dengan 12 detik."
+  },
+  "spbe-069": {
+    "kunci": "A",
+    "pembahasan": "Ukuran blok /26 adalah 64 alamat. Oktet 77 berada pada rentang 64–127."
+  },
+  "spbe-070": {
+    "kunci": "C",
+    "pembahasan": "/26 menyediakan 62 alamat host biasa. /27 hanya 30 sedangkan /25 lebih besar dari kebutuhan."
+  },
+  "spbe-071": {
+    "kunci": "E",
+    "pembahasan": "DHCP memberikan sewa alamat dan opsi konfigurasi jaringan."
+  },
+  "spbe-072": {
+    "kunci": "B",
+    "pembahasan": "Network Time Protocol menyelaraskan jam sistem ke sumber waktu acuan."
+  },
+  "spbe-073": {
+    "kunci": "D",
+    "pembahasan": "600 megabyte = 4.800 megabit. Bagi dengan 80 megabit per detik."
+  },
+  "spbe-074": {
+    "kunci": "A",
+    "pembahasan": "Empat instans dibutuhkan untuk trafik normal. Tambahkan satu sebagai toleransi kegagalan."
+  },
+  "spbe-075": {
+    "kunci": "C",
+    "pembahasan": "Horizontal menambah simpul. Vertikal menambah sumber daya pada satu simpul."
+  },
+  "spbe-076": {
+    "kunci": "E",
+    "pembahasan": "PaaS menyediakan lingkungan eksekusi terkelola tempat tim menyebarkan aplikasinya."
+  },
+  "spbe-077": {
+    "kunci": "B",
+    "pembahasan": "Penyimpanan bersama memisahkan keadaan sesi dari umur replika. Afinitas saja tidak menyelamatkan sesi saat replika mati."
+  },
+  "spbe-078": {
+    "kunci": "D",
+    "pembahasan": "Penyimpanan objek cocok untuk berkas tak terstruktur dengan identifikasi lewat kunci dan metadata."
+  },
+  "spbe-079": {
+    "kunci": "A",
+    "pembahasan": "RPO mengatur titik pemulihan data. RTO mengatur waktu pemulihan layanan."
+  },
+  "spbe-080": {
+    "kunci": "C",
+    "pembahasan": "Pemulihan nyata membuktikan data dapat dibaca dan digunakan kembali."
+  },
+  "spbe-081": {
+    "kunci": "E",
+    "pembahasan": "Pemulihan layanan diutamakan. Investigasi akar masalah dapat dilanjutkan setelah stabil."
+  },
+  "spbe-082": {
+    "kunci": "B",
+    "pembahasan": "Manajemen masalah mencari penyebab mendasar agar insiden tidak berulang."
+  },
+  "spbe-083": {
+    "kunci": "D",
+    "pembahasan": "Persentil menunjukkan batas untuk proporsi pengamatan tertentu, bukan nilai rata-rata."
+  },
+  "spbe-084": {
+    "kunci": "A",
+    "pembahasan": "Inkremental biasa menyimpan perubahan sejak cadangan sebelumnya. Semua mata rantai diperlukan."
+  },
+  "spbe-085": {
+    "kunci": "C",
+    "pembahasan": "Waktu henti 55 menit memenuhi RTO. Selisih titik data 8 menit melebihi toleransi 5 menit."
+  },
+  "spbe-086": {
+    "kunci": "E",
+    "pembahasan": "Batas kegagalan adalah 0,1% × 100.000 = 100. Sisa anggaran kesalahan 100 − 76."
+  },
+  "spbe-087": {
+    "kunci": "B",
+    "pembahasan": "Target 9 TB. Tambahan 2.000 GB dibagi 250 GB per bulan menghasilkan 8 bulan."
+  },
+  "spbe-088": {
+    "kunci": "D",
+    "pembahasan": "Pengelompokan menjaga sinyal utama dan mengurangi kelelahan operator tanpa menutup gangguan."
+  },
+  "spbe-089": {
+    "kunci": "A",
+    "pembahasan": "Cakupan nasional dan tiadanya jalur alternatif membuat dampak serta urgensi lebih besar."
+  },
+  "spbe-090": {
+    "kunci": "C",
+    "pembahasan": "Prinsip hak minimum memberikan izin sebatas keperluan pekerjaan."
+  },
+  "spbe-091": {
+    "kunci": "E",
+    "pembahasan": "Perubahan tugas memerlukan peninjauan otorisasi agar hak akses tidak menumpuk."
+  },
+  "spbe-092": {
+    "kunci": "B",
+    "pembahasan": "Data sintetis memenuhi kebutuhan pengujian tanpa membuka identitas nyata."
+  },
+  "spbe-093": {
+    "kunci": "D",
+    "pembahasan": "Jejak audit harus menghubungkan pelaku, waktu, objek dan perubahan tanpa mencatat rahasia."
+  },
+  "spbe-094": {
+    "kunci": "A",
+    "pembahasan": "Autentikasi memverifikasi identitas. Otorisasi memeriksa izin tindakan."
+  },
+  "spbe-095": {
+    "kunci": "C",
+    "pembahasan": "Dua peran independen mencegah satu orang mengendalikan seluruh transaksi tanpa pemeriksaan."
+  },
+  "spbe-096": {
+    "kunci": "E",
+    "pembahasan": "Integritas berkaitan dengan keutuhan dan perlindungan terhadap perubahan yang tidak sah."
+  },
+  "spbe-097": {
+    "kunci": "B",
+    "pembahasan": "Minimisasi data membatasi informasi sesuai tujuan. Kelompok kecil perlu diperhatikan karena bisa mengungkap identitas."
+  },
+  "spbe-098": {
+    "kunci": "D",
+    "pembahasan": "Penghentian akses tepat waktu menjaga batas kewenangan. Aset dan jejak audit tetap perlu dikelola."
+  },
+  "spbe-099": {
+    "kunci": "A",
+    "pembahasan": "Kata sandi adalah sesuatu yang diketahui. Kunci fisik adalah sesuatu yang dimiliki. Dua rahasia pengetahuan tetap satu kategori."
+  },
+  "spbe-100": {
+    "kunci": "C",
+    "pembahasan": "Berakhirnya retensi memicu penilaian tindakan sesuai jadwal dan otorisasi. Arsip permanen dapat memerlukan penyerahan alih-alih pemusnahan."
+  }
+}

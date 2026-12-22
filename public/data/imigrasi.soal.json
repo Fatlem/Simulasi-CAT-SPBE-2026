@@ -1,0 +1,602 @@
+[
+  {
+    "id": "imigrasi-001",
+    "topik": "Keimigrasian",
+    "soal": "Apa dua unsur utama dalam pengertian keimigrasian Indonesia?",
+    "pilihan": [
+      "Pajak impor dan pengangkutan barang",
+      "Kewarganegaraan dan pencatatan kelahiran saja",
+      "Transportasi domestik dan pariwisata",
+      "Pemeriksaan bagasi dan pungutan cukai",
+      "Lalu lintas orang masuk atau keluar wilayah Indonesia dan pengawasannya untuk menjaga kedaulatan"
+    ]
+  },
+  {
+    "id": "imigrasi-002",
+    "topik": "Keimigrasian",
+    "soal": "Yang termasuk fungsi keimigrasian dalam mendukung pembangunan adalah…",
+    "pilihan": [
+      "Penerbit akta kelahiran",
+      "Fasilitator pembangunan kesejahteraan masyarakat",
+      "Pemutus perkara pidana",
+      "Pengelola bea barang",
+      "Pelaksana sensus nasional"
+    ]
+  },
+  {
+    "id": "imigrasi-003",
+    "topik": "Keimigrasian",
+    "soal": "Wisatawan menyerahkan paspor kepada petugas saat tiba. Apa maksud utama pemeriksaan keimigrasian?",
+    "pilihan": [
+      "Menimbang batas bagasi",
+      "Mengesahkan kontrak hotel",
+      "Menerbitkan kartu keluarga",
+      "Memastikan identitas dan pemenuhan syarat perjalanan masuk",
+      "Menetapkan bea masuk barang"
+    ]
+  },
+  {
+    "id": "imigrasi-004",
+    "topik": "Keimigrasian",
+    "soal": "Di bandara internasional, lokasi resmi pemeriksaan orang masuk dan keluar wilayah Indonesia disebut…",
+    "pilihan": [
+      "Tempat Pemeriksaan Imigrasi",
+      "Kantor Wilayah",
+      "Pusat Aplikasi Visa",
+      "Rumah Detensi Imigrasi",
+      "Balai Pemasyarakatan"
+    ]
+  },
+  {
+    "id": "imigrasi-005",
+    "topik": "Keimigrasian",
+    "soal": "Mana contoh lokasi TPI selain bandar udara dan pelabuhan laut?",
+    "pilihan": [
+      "Terminal domestik mana pun",
+      "Kantor maskapai di pusat kota",
+      "Pos lintas batas yang ditetapkan untuk pemeriksaan imigrasi",
+      "Semua stasiun kereta antarkota",
+      "Kantor catatan sipil"
+    ]
+  },
+  {
+    "id": "imigrasi-006",
+    "topik": "Keimigrasian",
+    "soal": "Seseorang berkewarganegaraan asing menetap lama di Indonesia tanpa menjadi WNI. Dalam pengertian keimigrasian ia adalah…",
+    "pilihan": [
+      "WNI karena domisili",
+      "Deteni karena lama tinggal",
+      "Pengungsi secara otomatis",
+      "Diplomat",
+      "Orang Asing"
+    ]
+  },
+  {
+    "id": "imigrasi-007",
+    "topik": "Keimigrasian",
+    "soal": "Larangan sementara bagi seseorang untuk keluar dari Indonesia atas dasar yang ditentukan hukum disebut…",
+    "pilihan": [
+      "Repatriasi",
+      "Pencegahan",
+      "Penangkalan",
+      "Deportasi",
+      "Naturalisasi"
+    ]
+  },
+  {
+    "id": "imigrasi-008",
+    "topik": "Keimigrasian",
+    "soal": "Larangan bagi Orang Asing untuk masuk wilayah Indonesia karena alasan keimigrasian disebut…",
+    "pilihan": [
+      "Pendetensian",
+      "Pemulangan sukarela",
+      "Alih status",
+      "Penangkalan",
+      "Pencegahan"
+    ]
+  },
+  {
+    "id": "imigrasi-009",
+    "topik": "Keimigrasian",
+    "soal": "Tindakan paksa mengeluarkan Orang Asing dari wilayah Indonesia disebut…",
+    "pilihan": [
+      "Deportasi",
+      "Penangkalan",
+      "Pencegahan",
+      "Ekstensi izin",
+      "Registrasi"
+    ]
+  },
+  {
+    "id": "imigrasi-010",
+    "topik": "Keimigrasian",
+    "soal": "Seorang asing telah mendapat keputusan pendetensian pejabat imigrasi dan menghuni ruang detensi. Istilah yang tepat ialah…",
+    "pilihan": [
+      "Penjamin",
+      "Pemohon naturalisasi",
+      "Deteni",
+      "Klien pemasyarakatan",
+      "Narapidana"
+    ]
+  },
+  {
+    "id": "imigrasi-011",
+    "topik": "Keimigrasian",
+    "soal": "Unit pelaksana teknis untuk penampungan sementara Orang Asing yang dikenai tindakan administratif keimigrasian adalah…",
+    "pilihan": [
+      "Rumah Tahanan Negara",
+      "Lapas",
+      "Bapas",
+      "LPKA",
+      "Rumah Detensi Imigrasi"
+    ]
+  },
+  {
+    "id": "imigrasi-012",
+    "topik": "Keimigrasian",
+    "soal": "Petugas menelaah kesesuaian alamat dan kegiatan Orang Asing dengan data izin tinggal. Kegiatan ini terutama termasuk…",
+    "pilihan": [
+      "Pencatatan sipil",
+      "Pengawasan keimigrasian",
+      "Penerbitan paspor RI",
+      "Pemeriksaan bea masuk",
+      "Pembinaan narapidana"
+    ]
+  },
+  {
+    "id": "imigrasi-013",
+    "topik": "Keimigrasian",
+    "soal": "Apa tujuan koordinasi Tim Pengawasan Orang Asing lintas instansi?",
+    "pilihan": [
+      "Menghapus pemeriksaan dokumen",
+      "Menggantikan putusan pengadilan",
+      "Menerbitkan paspor negara asing",
+      "Memadukan informasi dan kegiatan pengawasan sesuai kewenangan masing-masing",
+      "Menyerahkan semua kewenangan ke pemilik penginapan"
+    ]
+  },
+  {
+    "id": "imigrasi-014",
+    "topik": "Keimigrasian",
+    "soal": "Prinsip kebijakan selektif dalam keimigrasian paling sesuai dengan tindakan mana?",
+    "pilihan": [
+      "Menilai manfaat serta risiko keamanan dan ketertiban sesuai ketentuan",
+      "Menerima semua pelintas tanpa pemeriksaan",
+      "Menolak orang karena bahasa ibu",
+      "Mendasarkan izin hanya pada harga tiket",
+      "Mengabaikan tujuan perjalanan"
+    ]
+  },
+  {
+    "id": "imigrasi-015",
+    "topik": "Keimigrasian",
+    "soal": "Tindakan Administratif Keimigrasian dibedakan dari pidana terutama karena…",
+    "pilihan": [
+      "Ditetapkan pengelola hotel",
+      "Tidak memerlukan dasar hukum",
+      "Berupa sanksi administratif oleh pejabat berwenang di luar proses peradilan",
+      "Selalu berupa hukuman penjara",
+      "Hanya dijatuhkan hakim pidana"
+    ]
+  },
+  {
+    "id": "imigrasi-016",
+    "topik": "Dokumen perjalanan",
+    "soal": "Dokumen yang diterbitkan pemerintah RI bagi WNI untuk melakukan perjalanan antarnegara disebut…",
+    "pilihan": [
+      "Visa kunjungan",
+      "Izin tinggal tetap",
+      "Kartu kedatangan",
+      "Surat jaminan",
+      "Paspor RI"
+    ]
+  },
+  {
+    "id": "imigrasi-017",
+    "topik": "Dokumen perjalanan",
+    "soal": "Dokumen yang memberi persetujuan bagi Orang Asing untuk melakukan perjalanan ke Indonesia dan menjadi dasar pemberian izin tinggal disebut…",
+    "pilihan": [
+      "Tiket keberangkatan",
+      "Visa Republik Indonesia",
+      "Paspor Indonesia",
+      "Kartu keluarga",
+      "Surat kehilangan"
+    ]
+  },
+  {
+    "id": "imigrasi-018",
+    "topik": "Dokumen perjalanan",
+    "soal": "Seorang asing ingin mengetahui sampai kapan ia diizinkan berada di Indonesia setelah masuk. Apa rujukan langsungnya?",
+    "pilihan": [
+      "Akhir masa penjualan tiket",
+      "Tanggal pencetakan paspor",
+      "Akhir masa pemesanan hotel",
+      "Masa berlaku izin tinggal yang diberikan",
+      "Tanggal habis kartu kredit"
+    ]
+  },
+  {
+    "id": "imigrasi-019",
+    "topik": "Dokumen perjalanan",
+    "soal": "Pelintas memiliki visa yang masih dapat digunakan. Apakah ia otomatis berhak melewati pemeriksaan masuk?",
+    "pilihan": [
+      "Tidak, ia tetap harus memenuhi persyaratan masuk saat diperiksa",
+      "Ya, visa menghapus semua pemeriksaan",
+      "Ya, bila tiket dibeli tunai",
+      "Ya, bila memiliki penjamin saja",
+      "Tidak, setiap visa harus diganti paspor RI"
+    ]
+  },
+  {
+    "id": "imigrasi-020",
+    "topik": "Dokumen perjalanan",
+    "soal": "Apa arti fasilitas bebas visa kunjungan bagi pelintas yang memenuhi syarat?",
+    "pilihan": [
+      "Tidak perlu dokumen perjalanan apa pun",
+      "Bebas dari pengawasan keimigrasian",
+      "Tidak perlu visa kunjungan untuk tujuan dan jangka yang diizinkan, dengan syarat masuk tetap berlaku",
+      "Boleh tinggal tanpa batas waktu",
+      "Bebas bekerja dalam semua bidang"
+    ]
+  },
+  {
+    "id": "imigrasi-021",
+    "topik": "Dokumen perjalanan",
+    "soal": "Visa yang diperoleh pada saat kedatangan di tempat yang ditentukan bagi pelintas yang memenuhi syarat dikenal sebagai…",
+    "pilihan": [
+      "Exit Permit Only",
+      "Izin tinggal tetap",
+      "Paspor dinas",
+      "Dokumen kependudukan",
+      "Visa on Arrival"
+    ]
+  },
+  {
+    "id": "imigrasi-022",
+    "topik": "Dokumen perjalanan",
+    "soal": "Apa pembeda utama paspor elektronik dibandingkan paspor biasa nonelektronik?",
+    "pilihan": [
+      "Hanya dapat digunakan di dalam negeri",
+      "Adanya cip elektronik yang menyimpan data pemegang termasuk biometrik",
+      "Pemegang otomatis bebas visa di semua negara",
+      "Tidak perlu halaman identitas",
+      "Tidak mempunyai masa berlaku"
+    ]
+  },
+  {
+    "id": "imigrasi-023",
+    "topik": "Dokumen perjalanan",
+    "soal": "Apa kepanjangan SPLP dalam konteks dokumen perjalanan Indonesia?",
+    "pilihan": [
+      "Sistem Pemeriksaan Lalu Penumpang",
+      "Surat Pelindungan Lintas Provinsi",
+      "Surat Perpanjangan Lama Paspor",
+      "Surat Perjalanan Laksana Paspor",
+      "Surat Persetujuan Lintas Pelabuhan"
+    ]
+  },
+  {
+    "id": "imigrasi-024",
+    "topik": "Dokumen perjalanan",
+    "soal": "WNI kehilangan paspor saat berada di luar negeri. Ke mana ia meminta bantuan dokumen perjalanan RI?",
+    "pilihan": [
+      "Perwakilan RI yang berwenang di negara tersebut",
+      "Kantor pajak negara tujuan",
+      "Agen perjalanan saja",
+      "Pengelola hotel",
+      "Kantor bea cukai keberangkatan di Indonesia"
+    ]
+  },
+  {
+    "id": "imigrasi-025",
+    "topik": "Dokumen perjalanan",
+    "soal": "WNI hendak berwisata dengan biaya pribadi tanpa penugasan negara. Jenis paspor RI yang lazim digunakan?",
+    "pilihan": [
+      "Visa diplomatik",
+      "Izin tinggal terbatas",
+      "Paspor biasa",
+      "Paspor dinas",
+      "Paspor diplomatik"
+    ]
+  },
+  {
+    "id": "imigrasi-026",
+    "topik": "Dokumen perjalanan",
+    "soal": "Apa makna izin masuk kembali bagi pemegang izin tinggal yang memenuhi ketentuan?",
+    "pilihan": [
+      "Perubahan status otomatis menjadi WNI",
+      "Penghapusan seluruh syarat perjalanan",
+      "Izin menetap di semua negara",
+      "Perpanjangan otomatis paspor asing",
+      "Izin untuk kembali masuk Indonesia setelah bepergian keluar dalam masa yang ditentukan"
+    ]
+  },
+  {
+    "id": "imigrasi-027",
+    "topik": "Dokumen perjalanan",
+    "soal": "Orang Asing ingin mengubah tujuan kegiatan dari wisata menjadi bekerja. Informasi awal paling tepat adalah…",
+    "pilihan": [
+      "Mulai bekerja lalu laporkan saat keluar",
+      "Periksa kesesuaian izin keimigrasian dan persyaratan kerja sebelum memulai",
+      "Semua izin wisata otomatis mencakup pekerjaan",
+      "Cukup menunjukkan kontrak kepada hotel",
+      "Cukup memiliki paspor elektronik"
+    ]
+  },
+  {
+    "id": "imigrasi-028",
+    "topik": "Dokumen perjalanan",
+    "soal": "Mana yang paling tepat menggambarkan kondisi overstay?",
+    "pilihan": [
+      "Mengganti tiket saat izin masih berlaku",
+      "Mengajukan paspor sebelum habis",
+      "Berpindah kota untuk wisata sesuai izin",
+      "Tetap berada di Indonesia setelah izin tinggal berakhir tanpa dasar izin yang berlaku",
+      "Memesan hotel melebihi masa libur kantor"
+    ]
+  },
+  {
+    "id": "imigrasi-029",
+    "topik": "Dokumen perjalanan",
+    "soal": "Dalam rekam perjalanan, apa yang menunjukkan pemberian izin masuk di TPI?",
+    "pilihan": [
+      "Tanda Masuk oleh pejabat imigrasi, termasuk bentuk elektronik sesuai ketentuan",
+      "Cap hotel",
+      "Kartu naik pesawat",
+      "Label bagasi",
+      "Bukti pembelian tiket"
+    ]
+  },
+  {
+    "id": "imigrasi-030",
+    "topik": "Dokumen perjalanan",
+    "soal": "Izin Tinggal Terbatas paling tepat disingkat…",
+    "pilihan": [
+      "TPI",
+      "SPLP",
+      "ITAS",
+      "ITAP",
+      "ITK"
+    ]
+  },
+  {
+    "id": "imigrasi-031",
+    "topik": "Layanan imigrasi",
+    "soal": "Nama pemohon pada formulir elektronik berbeda satu huruf dengan dokumen sumber. Apa langkah sebelum mengambil keputusan?",
+    "pilihan": [
+      "Pilih ejaan yang paling singkat",
+      "Biarkan hingga dokumen terbit",
+      "Gabungkan kedua ejaan",
+      "Tolak permanen tanpa klarifikasi",
+      "Cocokkan dokumen sumber dan minta klarifikasi melalui prosedur koreksi"
+    ]
+  },
+  {
+    "id": "imigrasi-032",
+    "topik": "Layanan imigrasi",
+    "soal": "Pembayaran paspor tercatat sukses di bank, tetapi status aplikasi belum berubah. Tindakan paling tepat?",
+    "pilihan": [
+      "Batalkan jadwal tanpa memeriksa",
+      "Telusuri referensi pembayaran melalui kanal resmi sebelum meminta transaksi baru",
+      "Langsung minta bayar ulang",
+      "Tandai lunas berdasar pesan lisan",
+      "Gunakan rekening pegawai"
+    ]
+  },
+  {
+    "id": "imigrasi-033",
+    "topik": "Layanan imigrasi",
+    "soal": "Pemohon meminta alamat situs untuk layanan visa elektronik Indonesia. Cara memberi rujukan yang tepat?",
+    "pilihan": [
+      "Gunakan tautan pendek dari grup wisata",
+      "Rekomendasikan akun pribadi petugas",
+      "Kirim daftar perantara yang menawarkan jaminan",
+      "Arahkan ke tautan layanan yang tercantum di portal resmi Ditjen Imigrasi",
+      "Pilih iklan hasil pencarian teratas"
+    ]
+  },
+  {
+    "id": "imigrasi-034",
+    "topik": "Layanan imigrasi",
+    "soal": "Seorang penumpang sulit memahami instruksi petugas karena kendala bahasa. Apa pendekatan paling andal?",
+    "pilihan": [
+      "Gunakan bantuan bahasa yang disetujui dan konfirmasikan kembali pemahaman",
+      "Minta orang asing di belakangnya membaca semua dokumen",
+      "Menaikkan volume suara saja",
+      "Lewati pertanyaan penting",
+      "Putuskan berdasarkan bahasa yang digunakan"
+    ]
+  },
+  {
+    "id": "imigrasi-035",
+    "topik": "Layanan imigrasi",
+    "soal": "Mesin pemeriksaan otomatis gagal membaca dokumen yang tampak utuh. Apa tindak lanjut yang proporsional?",
+    "pilihan": [
+      "Langsung sita dokumen tanpa dasar",
+      "Abaikan catatan kegagalan",
+      "Arahkan ke petugas untuk pemeriksaan lanjutan sesuai prosedur",
+      "Simpulkan dokumen palsu",
+      "Suruh melewati pemeriksaan"
+    ]
+  },
+  {
+    "id": "imigrasi-036",
+    "topik": "Layanan imigrasi",
+    "soal": "Seorang pemohon meminta jalur cepat dengan imbalan uang tunai pribadi. Bagaimana petugas menanganinya?",
+    "pilihan": [
+      "Terima bila antrean sedikit",
+      "Tunda pencatatan pembayaran",
+      "Alihkan kepada kenalan",
+      "Beri prioritas lalu minta sumbangan",
+      "Tolak, jelaskan opsi layanan resmi bila tersedia dan laporkan sesuai prosedur"
+    ]
+  },
+  {
+    "id": "imigrasi-037",
+    "topik": "Layanan imigrasi",
+    "soal": "Paspor siap diambil. Orang lain datang membawa foto bukti permohonan di HP. Apa penentu penyerahan?",
+    "pilihan": [
+      "Urutan kedatangan",
+      "Identitas dan kewenangan pengambilan yang memenuhi ketentuan",
+      "Kesamaan nama belakang saja",
+      "Kepemilikan ponsel",
+      "Keterangan lisan tetangga"
+    ]
+  },
+  {
+    "id": "imigrasi-038",
+    "topik": "Layanan imigrasi",
+    "soal": "Seseorang yang mengaku kerabat meminta riwayat perlintasan melalui telepon. Apa respons yang tepat?",
+    "pilihan": [
+      "Baca data setelah penelepon menyebut nama lengkap",
+      "Kirim data lewat pesan pribadi",
+      "Berikan tangkapan layar tanpa nama",
+      "Jaga kerahasiaan dan arahkan ke proses resmi untuk menilai hak akses",
+      "Berikan tanggal terakhir saja"
+    ]
+  },
+  {
+    "id": "imigrasi-039",
+    "topik": "Layanan imigrasi",
+    "soal": "Saat wawancara, jawaban pemohon terus digantikan pendamping dan pemohon tampak takut. Langkah paling tepat?",
+    "pilihan": [
+      "Fasilitasi klarifikasi yang aman sesuai prosedur dan koordinasikan perlindungan bila ada indikasi paksaan",
+      "Terima seluruh jawaban pendamping",
+      "Umumkan dugaan kepada antrean",
+      "Abaikan karena dokumen lengkap",
+      "Langsung tetapkan pendamping bersalah"
+    ]
+  },
+  {
+    "id": "imigrasi-040",
+    "topik": "Layanan imigrasi",
+    "soal": "Terdapat dua entri kedatangan untuk pelintas yang sama pada waktu hampir bersamaan. Apa langkah menjaga mutu data?",
+    "pilihan": [
+      "Gabungkan semua nama serupa",
+      "Buat entri baru untuk menyeimbangkan",
+      "Telusuri sumber dan waktu kedua entri sebelum koreksi yang tercatat",
+      "Hapus entri kedua otomatis",
+      "Simpan hanya data dengan nama lebih panjang"
+    ]
+  },
+  {
+    "id": "imigrasi-041",
+    "topik": "Layanan imigrasi",
+    "soal": "Dalam persiapan laporan harian, terdapat 360 kedatangan dan 290 keberangkatan. Berapa jumlah peristiwa perlintasan, jika setiap kejadian dicatat sekali?",
+    "pilihan": [
+      "70",
+      "360",
+      "290",
+      "580",
+      "650"
+    ]
+  },
+  {
+    "id": "imigrasi-042",
+    "topik": "Layanan imigrasi",
+    "soal": "Sebanyak 960 permohonan masuk. Sebanyak 12,5% perlu klarifikasi. Berapa yang tidak perlu klarifikasi?",
+    "pilihan": [
+      "880",
+      "840",
+      "120",
+      "820",
+      "850"
+    ]
+  },
+  {
+    "id": "imigrasi-043",
+    "topik": "Layanan imigrasi",
+    "soal": "Empat loket masing-masing melayani 6 pemohon per jam. Berapa kapasitas total dalam 2,5 jam pada laju konstan?",
+    "pilihan": [
+      "48",
+      "54",
+      "72",
+      "60",
+      "24"
+    ]
+  },
+  {
+    "id": "imigrasi-044",
+    "topik": "Layanan imigrasi",
+    "soal": "Pada pukul 08.00 terdapat 25 orang menunggu. Dalam satu jam datang 35 orang dan 42 selesai dilayani. Tidak ada yang pergi tanpa dilayani. Berapa yang tersisa termasuk yang sedang dilayani jika awalnya semua masih menunggu?",
+    "pilihan": [
+      "18",
+      "7",
+      "17",
+      "23",
+      "32"
+    ]
+  },
+  {
+    "id": "imigrasi-045",
+    "topik": "Layanan imigrasi",
+    "soal": "Dari 200 berkas, 16 memerlukan koreksi identitas, 12 koreksi alamat dan 4 memerlukan keduanya. Berapa berkas unik yang memerlukan setidaknya satu koreksi tersebut?",
+    "pilihan": [
+      "20",
+      "12",
+      "24",
+      "28",
+      "32"
+    ]
+  },
+  {
+    "id": "imigrasi-046",
+    "topik": "Layanan imigrasi",
+    "soal": "Waktu layanan lima pemohon adalah 6, 7, 7, 8, dan 32 menit. Indikator yang paling tahan terhadap satu nilai ekstrem untuk waktu tipikal beserta nilainya adalah…",
+    "pilihan": [
+      "Rata-rata 12 menit",
+      "Median 8 menit",
+      "Rentang 26 menit",
+      "Maksimum 32 menit",
+      "Median 7 menit"
+    ]
+  },
+  {
+    "id": "imigrasi-047",
+    "topik": "Layanan imigrasi",
+    "soal": "Ada perubahan persyaratan permohonan. Bagaimana menjaga konsistensi informasi antara loket dan kanal digital?",
+    "pilihan": [
+      "Umumkan hanya di grup internal",
+      "Gunakan satu naskah terverifikasi dengan tanggal berlaku dan perbarui semua kanal terkait",
+      "Perbarui hanya media sosial",
+      "Biarkan petugas menafsirkan sendiri",
+      "Hapus panduan tanpa pengganti"
+    ]
+  },
+  {
+    "id": "imigrasi-048",
+    "topik": "Layanan imigrasi",
+    "soal": "Pelintas mengeluh menerima perlakuan tidak sopan saat pemeriksaan. Catatan awal yang paling berguna berisi…",
+    "pilihan": [
+      "Asumsi tentang niat petugas",
+      "Unggahan publik riwayat perjalanan",
+      "Jumlah pengikut pelapor",
+      "Waktu, lokasi, uraian kejadian, bukti relevan dan nomor tindak lanjut",
+      "Penilaian karakter pelapor"
+    ]
+  },
+  {
+    "id": "imigrasi-049",
+    "topik": "Layanan imigrasi",
+    "soal": "Pemeriksaan tertunda karena gangguan sistem lintas unit. Apa yang perlu disampaikan kepada penumpang?",
+    "pilihan": [
+      "Dampak layanan, langkah yang harus diikuti dan waktu pembaruan informasi berikut",
+      "Janji pulih dalam lima menit tanpa dasar",
+      "Detail internal sistem dan akun petugas",
+      "Dugaan siapa penyebabnya",
+      "Tidak ada informasi sampai semua selesai"
+    ]
+  },
+  {
+    "id": "imigrasi-050",
+    "topik": "Layanan imigrasi",
+    "soal": "Saat pergantian petugas, satu kasus klarifikasi dokumen belum selesai. Serah terima terbaik memuat…",
+    "pilihan": [
+      "Foto dokumen di akun pribadi",
+      "Instruksi memulai ulang tanpa melihat catatan",
+      "Nomor kasus, pemeriksaan yang sudah dilakukan, status, langkah berikut dan penanggung jawab",
+      "Nama pelintas saja",
+      "Kesimpulan tanpa bukti"
+    ]
+  }
+]
